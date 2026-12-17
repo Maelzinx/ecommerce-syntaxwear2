@@ -1,4 +1,20 @@
 body{
     font-family: var(--fonte-principal);
     color: #333333;
+    background: #000000;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+.nav-icons a {
+    display: block;
+}
+
+.nav-icons img {
+    width: 1.5em;
+    height: 1.5em;
 }
